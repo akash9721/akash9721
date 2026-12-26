@@ -30,20 +30,8 @@
 <br clear="right" />
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
-  <img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white" />
-  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img alt="Spring AI" src="https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-7C3AED?style=for-the-badge" />
-  <img alt="MCP" src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" />
-  <img alt="Vector DB (Pinecone)" src="https://img.shields.io/badge/Vector_DB_(Pinecone)-102A43?style=for-the-badge" />
-</p>
+<p align="left"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,aws,docker,git&perline=8" height="48" alt="Java, Spring, Hibernate, MySQL, Redis, AWS, Docker, Git" /> <img src="./genai.svg" height="48" alt="Spring AI, RAG, MCP, Vector DB" /></p><img width="216" height="48" alt="genai" src="https://github.com/user-attachments/assets/5f87112a-1238-4dfa-9f02-8c7e66537e33" />
+
 
 <!-- <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=akash9721&layout=compact" alt="Most used languages" height="170" />
