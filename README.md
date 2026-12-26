@@ -30,7 +30,7 @@
 <br clear="right" />
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,aws,docker,git&perline=8" height="48" alt="Java, Spring, Hibernate, MySQL, Redis, AWS, Docker, Git" /> <img src="./genai.svg" height="48" alt="Spring AI, RAG, MCP, Vector DB" /></p><img width="216" height="48" alt="genai" src="https://github.com/user-attachments/assets/5f87112a-1238-4dfa-9f02-8c7e66537e33" />
+<p align="left"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,aws,docker,git&perline=8" height="48" alt="Java, Spring, Hibernate, MySQL, Redis, AWS, Docker, Git" /> <img src="./genai.svg" height="48" /></p><img width="216" height="48" alt="genai" src="https://github.com/user-attachments/assets/5f87112a-1238-4dfa-9f02-8c7e66537e33" />
 
 
 <!-- <p align="center">
