@@ -1,7 +1,7 @@
 <img width="100%" alt="Akash Kumar, Java Backend Developer" src="https://github.com/user-attachments/assets/e7aa601b-bfe3-4431-b2c0-e442fa2db062" />
 
-<h1 align="center">Hi 👋, I’m Akash Kumar</h1>
-<h3 align="center">Java Backend Developer | Spring Boot &amp; GenAI</h3>
+<!-- <h1 align="center">Hi 👋, I’m Akash Kumar</h1>
+<h3 align="center">Java Backend Developer | Spring Boot &amp; GenAI</h3> -->
 
 <p align="left"><img src="https://komarev.com/ghpvc/?username=akash9721&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /></p>
 
