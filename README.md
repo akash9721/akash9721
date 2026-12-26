@@ -30,8 +30,8 @@
 <br clear="right" />
 
 <p align="left">
-  <img width="61%" alt="Java, Spring, Hibernate, MySQL, Redis, AWS, Docker, Git" src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,aws,docker,git&perline=8" />
-  <img width="30%" alt="Spring AI, RAG, MCP, Vector DB" src="https://github.com/user-attachments/assets/5f87112a-1238-4dfa-9f02-8c7e66537e33" />
+  <img height="30" alt="Java, Spring, Hibernate, MySQL, Redis, AWS, Docker, Git" src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,aws,docker,git&perline=8" />
+  <img height="30" alt="Spring AI, RAG, MCP, Vector DB" src="https://github.com/user-attachments/assets/5f87112a-1238-4dfa-9f02-8c7e66537e33" />
 </p>
 
 
