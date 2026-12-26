@@ -28,7 +28,7 @@
 </p>
 
 <br clear="right" />
-
+<h3 align="left">Languages and Tools:</h3>
 <p align="left">
   <img height="40" alt="Java, Spring, Hibernate, MySQL, Redis, AWS, Docker, Git" src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,aws,docker,git&perline=8" />
   <img height="40" alt="Spring AI, RAG, MCP, Vector DB" src="https://github.com/user-attachments/assets/5f87112a-1238-4dfa-9f02-8c7e66537e33" />
