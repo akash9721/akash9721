@@ -1,4 +1,3 @@
-![Uploading banner.svg…]()
 <p align="center"><img src="./banner.svg" alt="Akash Kumar, Java Backend Developer" width="100%" /></p>
 
 <h1 align="center">Hi 👋, I’m Akash Kumar</h1>
