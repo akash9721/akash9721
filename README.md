@@ -1,3 +1,5 @@
+<img width="300" height="75" alt="banner" src="https://github.com/user-attachments/assets/f7298cc1-e663-4feb-a33b-84c80d34cb72" />
+<img width="210" height="150" alt="coder" src="https://github.com/user-attachments/assets/9ee9ff75-09bf-4f18-abfd-e9f4b6b6462d" />
 <p align="center"><img src="./banner.svg" alt="Akash Kumar, Java Backend Developer" width="100%"></p>
 
 <h1 align="center">Hi 👋, I’m Akash Kumar</h1>
