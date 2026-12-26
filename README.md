@@ -32,7 +32,11 @@
 <h3 align="left">Languages and Tools:</h3>
 <p align="left"><img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,redis,aws,docker,git,github,linux,python&perline=11" alt="Java, Spring, Hibernate, MySQL, Redis, AWS, Docker, Git, GitHub, Linux, Python" /></p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=akash9721&layout=compact" alt="Most used languages" height="170" />
   <img src="https://streak-stats.demolab.com/?user=akash9721" alt="GitHub streak" height="170" />
+</p> -->
+<p align="center">
+  <img width="41%" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=akash9721&layout=compact" />
+  <img width="57%" alt="GitHub streak" src="https://streak-stats.demolab.com/?user=akash9721" />
 </p>
